@@ -792,15 +792,6 @@ window.ARTWORKS = [
 "cert": "MS-2026-0393"
 },
 {
-"id": "navratri-rangoli",
-"title": "Navratri Rangoli",
-"cat": "rangoli",
-"date": "2026-10-12",
-"w": 1200,
-"h": 1200,
-"cert": "MS-2026-0392"
-},
-{
 "id": "sea-stone-shell-painting",
 "title": "Sea Stone Shell Painting",
 "cat": "paintings",
