@@ -1,5 +1,14 @@
 window.ARTWORKS = [
 {
+"id": "a-symphony-of-expression-beauty-tradition-beyond-colours",
+"title": "A Symphony of Expression, Beauty & Tradition \u2013 Beyond Colours",
+"cat": "paintings",
+"date": "2026-12-02",
+"w": 1007,
+"h": 1200,
+"cert": "MS-2026-0633"
+},
+{
 "id": "sacred-harmony-the-divine-om-mandala",
 "title": "Sacred Harmony \u2013 the Divine Om Mandala",
 "cat": "mandalas",
