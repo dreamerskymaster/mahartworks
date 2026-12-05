@@ -18,6 +18,15 @@ window.ARTWORKS = [
 "cert": "MS-2026-0632"
 },
 {
+"id": "hanuman-saibaba",
+"title": "Hanuman & Saibaba",
+"cat": "paintings",
+"date": "2026-11-15",
+"w": 1200,
+"h": 1200,
+"cert": "MS-2026-0631"
+},
+{
 "id": "potrait-of-my-family-as-kid",
 "title": "Potrait of My Family As Kid",
 "cat": "paintings",
