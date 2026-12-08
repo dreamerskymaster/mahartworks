@@ -810,15 +810,6 @@ window.ARTWORKS = [
 "cert": "MS-2026-0393"
 },
 {
-"id": "sea-stone-shell-painting",
-"title": "Sea Stone Shell Painting",
-"cat": "paintings",
-"date": "2026-10-10",
-"w": 1200,
-"h": 1200,
-"cert": "MS-2026-0391"
-},
-{
 "id": "krishna-playing-flute-2",
 "title": "Krishna Playing Flute",
 "cat": "paintings",
@@ -826,15 +817,6 @@ window.ARTWORKS = [
 "w": 900,
 "h": 1200,
 "cert": "MS-2026-0390"
-},
-{
-"id": "stone-painting",
-"title": "Stone Painting",
-"cat": "paintings",
-"date": "2026-10-03",
-"w": 1200,
-"h": 628,
-"cert": "MS-2026-0389"
 },
 {
 "id": "raksha-bandhan",
