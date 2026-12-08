@@ -1,5 +1,14 @@
 window.ARTWORKS = [
 {
+"id": "divine-embrace-celebration-of-colour-love-devotion-harmony",
+"title": "Divine Embrace- Celebration of Colour, Love, Devotion, Harmony",
+"cat": "paintings",
+"date": "2026-12-08",
+"w": 900,
+"h": 1200,
+"cert": "MS-2026-0634"
+},
+{
 "id": "a-symphony-of-expression-beauty-tradition-beyond-colours",
 "title": "A Symphony of Expression, Beauty & Tradition \u2013 Beyond Colours",
 "cat": "paintings",
