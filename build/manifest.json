@@ -2582,6 +2582,14 @@
 "MS-2026-0636": [
 "674d747b1b94517259e549b9e5bf899e",
 "pebbles-of-joy-stories-on-a-stone-canvas"
+],
+"MS-2026-0637": [
+"d7d5c71855138aeb4c315b9cd4cf6508",
+"family-potrait"
+],
+"MS-2026-0638": [
+"d662bd9c64d477746970f61e431266de",
+"samartha-bharat-swachha-bharat"
 ]
 },
 "facts": {
@@ -5549,6 +5557,12 @@
 "px": 9979684,
 "w": 1161
 },
+"d662bd9c64d477746970f61e431266de": {
+"h": 15822046452036362077,
+"hgt": 874,
+"px": 3995452,
+"w": 1200
+},
 "d67b4071aa7b052de97bc1aa65097c38": {
 "h": 12444661152255494338,
 "hgt": 1200,
@@ -5566,6 +5580,12 @@
 "hgt": 1200,
 "px": 15925248,
 "w": 900
+},
+"d7d5c71855138aeb4c315b9cd4cf6508": {
+"h": 8452442008069746222,
+"hgt": 1026,
+"px": 6369486,
+"w": 1200
 },
 "d7f8943a2bad8cefc079bac825e875cd": {
 "h": 14393894083123163963,
@@ -6667,6 +6687,10 @@
 ],
 "family-portrait-three-faces": [
 "29bfa3dee5ed0851d666dff033e321af",
+1
+],
+"family-potrait": [
+"d7d5c71855138aeb4c315b9cd4cf6508",
 1
 ],
 "family-tree-wall-mural": [
@@ -7951,6 +7975,10 @@
 ],
 "saibaba-on-canvas": [
 "18c5d52f2755e2f35fb47bdb8ee9c304",
+1
+],
+"samartha-bharat-swachha-bharat": [
+"d662bd9c64d477746970f61e431266de",
 1
 ],
 "saraswati-diamond-painting": [

@@ -1,5 +1,23 @@
 window.ARTWORKS = [
 {
+"id": "samartha-bharat-swachha-bharat",
+"title": "Samartha Bharat- Swachha Bharat",
+"cat": "paintings",
+"date": "2026-12-10",
+"w": 1200,
+"h": 874,
+"cert": "MS-2026-0638"
+},
+{
+"id": "family-potrait",
+"title": "Family Potrait",
+"cat": "paintings",
+"date": "2026-12-10",
+"w": 1200,
+"h": 1026,
+"cert": "MS-2026-0637"
+},
+{
 "id": "pebbles-of-joy-stories-on-a-stone-canvas",
 "title": "Pebbles of Joy: Stories on a Stone Canvas",
 "cat": "paintings",
