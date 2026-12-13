@@ -15,8 +15,8 @@
 - [Oil Paintings](https://vanna-reverie.pages.dev/oils): 2 artworks. Oil paintings on canvas: deities such as Panchamukhi Hanuman, Kathakali faces, running horses and landscapes.
 - [Drawings & Sketches](https://vanna-reverie.pages.dev/drawings): 153 artworks. Pencil sketches, line drawings, doodles and zentangle patterns in sketch pen and crayon, many from her sketchbook.
 - [Mandalas](https://vanna-reverie.pages.dev/mandalas): 59 artworks. Hand-drawn mandalas: intricate circular patterns, in colour and in black and white.
-- [Rangoli & Kolam](https://vanna-reverie.pages.dev/rangoli): 120 artworks. Rangoli and kolam made for festivals and special days, such as Diwali, Onam, Pongal and Navratri. Rangoli is temporary floor art; similar designs can be made on request.
-- [Crafts](https://vanna-reverie.pages.dev/crafts): 2 artworks. Handmade crafts: mirror work, embroidery, painted plates, diya holders, door hangings and best-out-of-waste pieces.
+- [Rangoli & Kolam](https://vanna-reverie.pages.dev/rangoli): 119 artworks. Rangoli and kolam made for festivals and special days, such as Diwali, Onam, Pongal and Navratri. Rangoli is temporary floor art; similar designs can be made on request.
+- [Crafts](https://vanna-reverie.pages.dev/crafts): 3 artworks. Handmade crafts: mirror work, embroidery, painted plates, diya holders, door hangings and best-out-of-waste pieces.
 
 Every artwork has its own page at https://vanna-reverie.pages.dev/art/<id>, with its title, category, date and an enquiry link.
 
@@ -183,7 +183,7 @@ From life’s many roles to discovering my artist’s soul, every canvas reflect
 - [Deer In Forest Watercolor](https://vanna-reverie.pages.dev/art/deer-in-forest-watercolor): July 2022
 - [Stained Glass Arch Window](https://vanna-reverie.pages.dev/art/stained-glass-arch-window): July 2022
 - [Abstract Woman Face On Brown](https://vanna-reverie.pages.dev/art/abstract-woman-face-on-brown): July 2022
-- [Woman Lying With Butterflies](https://vanna-reverie.pages.dev/art/woman-lying-with-butterflies): July 2022
+- [Woman Carried by Butterflies](https://vanna-reverie.pages.dev/art/woman-lying-with-butterflies): July 2022
 - [Teddy On Moon I Miss You](https://vanna-reverie.pages.dev/art/teddy-on-moon-i-miss-you): July 2022
 - [Swirling Steam Teacup](https://vanna-reverie.pages.dev/art/swirling-steam-teacup): July 2022
 - [Blue Butterflies And Grass](https://vanna-reverie.pages.dev/art/blue-butterflies-and-grass): July 2022
@@ -361,11 +361,11 @@ From life’s many roles to discovering my artist’s soul, every canvas reflect
 - [Woman In Saree Under Tree](https://vanna-reverie.pages.dev/art/woman-in-saree-under-tree): November 2021
 - [Woman In Lehenga With Butterflies](https://vanna-reverie.pages.dev/art/woman-in-lehenga-with-butterflies): November 2021
 - [Female Thinking Phases](https://vanna-reverie.pages.dev/art/femal-thinking): November 2021
-- [Girl And Beach Silhouette Sketch](https://vanna-reverie.pages.dev/art/girl-and-beach-silhouette-sketch): November 2021
+- [Female Thinking](https://vanna-reverie.pages.dev/art/girl-and-beach-silhouette-sketch): November 2021
 - [Diwali Peacocks And Ganesha](https://vanna-reverie.pages.dev/art/diwali-peacocks-and-ganesha): November 2021
 - [Woman In Green Outfit Drawing](https://vanna-reverie.pages.dev/art/woman-in-green-outfit-drawing): October 2021
 - [Never Ever Let Me Go Couple](https://vanna-reverie.pages.dev/art/never-ever-let-me-go-couple): October 2021
-- [Woman Dancing At Sunset](https://vanna-reverie.pages.dev/art/woman-dancing-at-sunset): October 2021
+- [Fisher Women](https://vanna-reverie.pages.dev/art/woman-dancing-at-sunset): October 2021
 - [Friendship Heart Drawing](https://vanna-reverie.pages.dev/art/friendship-heart-drawing): October 2021
 - [Woman In Confetti Dress](https://vanna-reverie.pages.dev/art/woman-in-confetti-dress): September 2021
 - [Toucan with Flowers](https://vanna-reverie.pages.dev/art/toucan-with-flowers): September 2021
@@ -398,7 +398,7 @@ From life’s many roles to discovering my artist’s soul, every canvas reflect
 - [Swan And Peacock Sketch Page](https://vanna-reverie.pages.dev/art/swan-and-peacock-sketch-page): July 2021
 - [Minimal Figure Sketch Page](https://vanna-reverie.pages.dev/art/minimal-figure-sketch-page): July 2021
 - [Love Heart Doodle Page](https://vanna-reverie.pages.dev/art/love-heart-doodle-page): July 2021
-- [Hearts And Faces Sketch Page](https://vanna-reverie.pages.dev/art/hearts-and-faces-sketch-page): July 2021
+- [Assorted Line Art](https://vanna-reverie.pages.dev/art/hearts-and-faces-sketch-page): July 2021
 - [Girl And Swan Sketch Page](https://vanna-reverie.pages.dev/art/girl-and-swan-sketch-page): July 2021
 - [Dove And Peacock Sketch Page](https://vanna-reverie.pages.dev/art/dove-and-peacock-sketch-page): July 2021
 - [Woman In Saree Sketch Page](https://vanna-reverie.pages.dev/art/woman-in-saree-sketch-page): June 2021
@@ -520,7 +520,7 @@ From life’s many roles to discovering my artist’s soul, every canvas reflect
 - [Mandala Around Blue Eye](https://vanna-reverie.pages.dev/art/mandala-around-blue-eye)
 - [Fish Border Mandala](https://vanna-reverie.pages.dev/art/fish-border-mandala)
 
-### Rangoli & Kolam (120)
+### Rangoli & Kolam (119)
 
 - [Vasu & Dhanteras Rangoli](https://vanna-reverie.pages.dev/art/vasu-dhanteras-rangoli): November 2026
 - [Diwali Rangoli Made in Temple](https://vanna-reverie.pages.dev/art/diwali-rangoli-made-in-temple): November 2026
@@ -624,7 +624,6 @@ From life’s many roles to discovering my artist’s soul, every canvas reflect
 - [Lovebirds Heart Rangoli](https://vanna-reverie.pages.dev/art/lovebirds-heart-rangoli): February 2022
 - [Happy Diwali Swan Rangoli](https://vanna-reverie.pages.dev/art/happy-diwali-swan-rangoli): November 2021
 - [Kolhapur Mahalakshmi Rangoli](https://vanna-reverie.pages.dev/art/dushera-rangoli): October 2021
-- [Peacock Feather Rangoli Plate](https://vanna-reverie.pages.dev/art/peacock-feather-rangoli-plate): October 2021
 - [Shivratri Kolam](https://vanna-reverie.pages.dev/art/shivratri-kolam): March 2021
 - [Womens Day Rangoli](https://vanna-reverie.pages.dev/art/womens-day-rangoli): March 2021
 - [Womens Day Heart Rangoli](https://vanna-reverie.pages.dev/art/womens-day-heart-rangoli): March 2021
@@ -643,7 +642,8 @@ From life’s many roles to discovering my artist’s soul, every canvas reflect
 - [Floral And Geometric Rangoli](https://vanna-reverie.pages.dev/art/floral-and-geometric-rangoli)
 - [Diwali Diya Rangoli](https://vanna-reverie.pages.dev/art/diwali-diya-rangoli)
 
-### Crafts (2)
+### Crafts (3)
 
 - [Shubh Labh Painted Diya Holders](https://vanna-reverie.pages.dev/art/shubh-labh-painted-diya-holders): October 2025
 - [Best Out Waste Tissue Art](https://vanna-reverie.pages.dev/art/best-out-waste-tissue-art): November 2024
+- [Durga Foot](https://vanna-reverie.pages.dev/art/peacock-feather-rangoli-plate): October 2021

@@ -2926,7 +2926,7 @@ window.ARTWORKS = [
 },
 {
 "id": "woman-lying-with-butterflies",
-"title": "Woman Lying With Butterflies",
+"title": "Woman Carried by Butterflies",
 "cat": "paintings",
 "date": "2022-07-09",
 "w": 1200,
@@ -3448,7 +3448,7 @@ window.ARTWORKS = [
 },
 {
 "id": "girl-and-beach-silhouette-sketch",
-"title": "Girl And Beach Silhouette Sketch",
+"title": "Female Thinking",
 "cat": "drawings",
 "date": "2021-11-03",
 "w": 900,
@@ -3511,7 +3511,7 @@ window.ARTWORKS = [
 },
 {
 "id": "woman-dancing-at-sunset",
-"title": "Woman Dancing At Sunset",
+"title": "Fisher Women",
 "cat": "drawings",
 "date": "2021-10-20",
 "w": 900,
@@ -3547,8 +3547,8 @@ window.ARTWORKS = [
 },
 {
 "id": "peacock-feather-rangoli-plate",
-"title": "Peacock Feather Rangoli Plate",
-"cat": "rangoli",
+"title": "Durga Foot",
+"cat": "crafts",
 "date": "2021-10-10",
 "w": 1200,
 "h": 971,
@@ -3916,7 +3916,7 @@ window.ARTWORKS = [
 },
 {
 "id": "hearts-and-faces-sketch-page",
-"title": "Hearts And Faces Sketch Page",
+"title": "Assorted Line Art",
 "cat": "drawings",
 "date": "2021-07-15",
 "w": 1200,
