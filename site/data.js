@@ -4249,7 +4249,7 @@ window.ARTWORKS = [
 },
 {
 "id": "shankh-and-lotus-rangoli",
-"title": "Shankh And Lotus Rangoli",
+"title": "Shankh and Knot Rangoli",
 "cat": "rangoli",
 "date": "",
 "w": 960,
