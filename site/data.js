@@ -1,5 +1,14 @@
 window.ARTWORKS = [
 {
+"id": "whispers-of-golden-cascade-where-quiet-waters-meet-stillness-in-motion-peace",
+"title": "Whispers of Golden Cascade, Where Quiet Waters Meet Stillness in Motion, Peace",
+"cat": "paintings",
+"date": "2026-12-15",
+"w": 928,
+"h": 1200,
+"cert": "MS-2026-0639"
+},
+{
 "id": "samartha-bharat-swachha-bharat",
 "title": "Samartha Bharat- Swachha Bharat",
 "cat": "paintings",
