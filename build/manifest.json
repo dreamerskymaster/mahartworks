@@ -2594,6 +2594,10 @@
 "MS-2026-0639": [
 "010c5163941cf9dc73e4f830999a2b20",
 "whispers-of-golden-cascade-where-quiet-waters-meet-stillness-in-motion-peace"
+],
+"MS-2026-0640": [
+"bf67e5ada9d6597a0642fe2edcaeb9ea",
+"family-potrait"
 ]
 },
 "facts": {
@@ -5141,6 +5145,12 @@
 "px": 785408,
 "w": 1024
 },
+"bf67e5ada9d6597a0642fe2edcaeb9ea": {
+"h": 6022907924262068962,
+"hgt": 985,
+"px": 8114664,
+"w": 1200
+},
 "bfbcfbe9e1a8fd2c5f2b7507da14c171": {
 "h": 14478751606821343221,
 "hgt": 900,
@@ -5590,12 +5600,6 @@
 "hgt": 1200,
 "px": 15925248,
 "w": 900
-},
-"d7d5c71855138aeb4c315b9cd4cf6508": {
-"h": 8452442008069746222,
-"hgt": 1026,
-"px": 6369486,
-"w": 1200
 },
 "d7f8943a2bad8cefc079bac825e875cd": {
 "h": 14393894083123163963,
@@ -6700,7 +6704,7 @@
 1
 ],
 "family-potrait": [
-"d7d5c71855138aeb4c315b9cd4cf6508",
+"bf67e5ada9d6597a0642fe2edcaeb9ea",
 1
 ],
 "family-tree-wall-mural": [

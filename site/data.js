@@ -1,5 +1,14 @@
 window.ARTWORKS = [
 {
+"id": "family-potrait",
+"title": "Family Potrait",
+"cat": "paintings",
+"date": "2026-12-19",
+"w": 1200,
+"h": 985,
+"cert": "MS-2026-0640"
+},
+{
 "id": "whispers-of-golden-cascade-where-quiet-waters-meet-stillness-in-motion-peace",
 "title": "Whispers of Golden Cascade, Where Quiet Waters Meet Stillness in Motion, Peace",
 "cat": "paintings",
@@ -16,15 +25,6 @@ window.ARTWORKS = [
 "w": 1200,
 "h": 874,
 "cert": "MS-2026-0638"
-},
-{
-"id": "family-potrait",
-"title": "Family Potrait",
-"cat": "paintings",
-"date": "2026-12-10",
-"w": 1200,
-"h": 1026,
-"cert": "MS-2026-0637"
 },
 {
 "id": "pebbles-of-joy-stories-on-a-stone-canvas",
@@ -2683,7 +2683,7 @@ window.ARTWORKS = [
 },
 {
 "id": "ganesha-names-diamond-painting",
-"title": "Ganesha Names Diamond Painting",
+"title": "Ganesha Painting",
 "cat": "paintings",
 "date": "2022-08-29",
 "w": 1200,
