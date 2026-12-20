@@ -4176,15 +4176,6 @@ window.ARTWORKS = [
 "cert": "MS-2026-0522"
 },
 {
-"id": "three-childhoods-family-painting",
-"title": "Three Childhoods Family Painting",
-"cat": "paintings",
-"date": "",
-"w": 675,
-"h": 1200,
-"cert": "MS-2026-0521"
-},
-{
 "id": "teddy-with-gifts-under-stars",
 "title": "Teddy With Gifts Under Stars",
 "cat": "drawings",
@@ -4897,7 +4888,7 @@ window.ARTWORKS = [
 },
 {
 "id": "family-portrait-three-faces",
-"title": "Family Portrait Three Faces",
+"title": "Family Potrait Us",
 "cat": "paintings",
 "date": "",
 "w": 1200,
