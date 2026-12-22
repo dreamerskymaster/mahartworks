@@ -177,7 +177,8 @@ tests/shop/            unit + browser tests with a mock Supabase (server.mjs); `
    numbers stored with Supabase, sharing with the courier, UPI and pickup.
    - Because the shop collects buyers' personal data, this **DPDP Act 2023 privacy notice is mandatory**. Keep it in
      step with what the shop does.
-   - Confirm the Mumbai, returns and commission defaults with her. Add a GSTIN if she registers.
+   - Confirm the Mumbai and commission defaults with her. Returns: none (all sales final, Ajith 2026-12-21); the
+     damaged / wrong / not-as-described refund must stay. Add a GSTIN if she registers.
 9. **Google sign-in (later, optional)**:
    - Google Cloud → OAuth client (web), with redirect `https://<project>.supabase.co/auth/v1/callback`.
    - Supabase → Authentication → Providers → Google, using that client's id and secret.

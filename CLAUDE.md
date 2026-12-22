@@ -4,7 +4,10 @@ Ajith's site for his mom's art business in India. Live: https://vanna-reverie.pa
 (the old https://mah-artworks.pages.dev 301-redirects every path there since 2026-11-10).
 Repo: `dreamerskymaster/mahartworks` (public), branch `main`. README has the how-to; this file is the rules and status.
 
-## Status (2026-11-23)
+## Status (2026-12-21)
+- **2026-12-21 no-returns policy** (Ajith's ask): policies "Returns" became "No returns" (all sales final, ready
+  artworks and commissions); damaged / wrong / not-as-described refund kept; Last updated 21 December 2026.
+  Card / debit / bank-transfer payments NOT added (needs a gateway account in her name; see the 11-04 payments note).
 - **Live and automatic:** the Vanna Reverie gallery, artwork/category pages, certificates and /verify, policies.
   Her Drive edits go live within ~20 min. Nothing to do day to day.
 - **2026-11-10 (her 11-06 emails):** address moved to vanna-reverie.pages.dev (new Pages project; old one redirects);
@@ -181,8 +184,10 @@ Repo: `dreamerskymaster/mahartworks` (public), branch `main`. README has the how
 - Her story in About is her own words — quote verbatim, don't edit. Only change it when she asks (2026-10-13: she added "and oil painting").
 - Footer line "Made by Ajith, for his only loving Mom" stays.
 - `site/policies.html` is written for an Indian sole proprietor (DPDP Act 2023, Consumer Protection
-  E-Commerce Rules 2020, Copyright Act 1957, RPwD Act 2016). Mumbai, the returns and the commission terms
-  were confirmed by Ajith on 2026-10-13. Add GSTIN there if she registers.
+  E-Commerce Rules 2020, Copyright Act 1957, RPwD Act 2016). Mumbai and the commission terms were confirmed
+  by Ajith on 2026-10-13. **No returns** (Ajith 2026-12-21): all sales final, no change-of-mind returns or
+  exchanges; the "Damaged or wrong item" refund stays (E-Commerce Rules 2020 r.7(4): a seller cannot refuse to take
+  back and refund defective, wrong, not-as-described or late goods), so never remove it. Add GSTIN there if she registers.
 - No trackers, cookies or third-party requests (fonts are self-hosted) — the privacy policy says so.
   (Cloudflare adds its own NEL/Report-To headers at the edge; minor, known.)
 
