@@ -2598,6 +2598,10 @@
 "MS-2026-0640": [
 "bf67e5ada9d6597a0642fe2edcaeb9ea",
 "family-potrait"
+],
+"MS-2026-0641": [
+"fad4b618e56e0aa625835c80641fe1a8",
+"whispers-of-the-diya-sacred-glow-festive-radiance"
 ]
 },
 "facts": {
@@ -6045,6 +6049,12 @@
 "px": 5570435,
 "w": 856
 },
+"fad4b618e56e0aa625835c80641fe1a8": {
+"h": 506381348515555187,
+"hgt": 1200,
+"px": 8820792,
+"w": 868
+},
 "fb74eabf4b04df349ea1c08c6d9c2114": {
 "h": 11168619164580981798,
 "hgt": 897,
@@ -8307,6 +8317,10 @@
 ],
 "whispers-of-golden-cascade-where-quiet-waters-meet-stillness-in-motion-peace": [
 "010c5163941cf9dc73e4f830999a2b20",
+1
+],
+"whispers-of-the-diya-sacred-glow-festive-radiance": [
+"fad4b618e56e0aa625835c80641fe1a8",
 1
 ],
 "white-deer-under-moonlit-tree": [

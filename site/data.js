@@ -1,5 +1,14 @@
 window.ARTWORKS = [
 {
+"id": "whispers-of-the-diya-sacred-glow-festive-radiance",
+"title": "Whispers of the Diya: Sacred Glow & Festive Radiance \u2728",
+"cat": "paintings",
+"date": "2026-12-23",
+"w": 868,
+"h": 1200,
+"cert": "MS-2026-0641"
+},
+{
 "id": "family-potrait",
 "title": "Family Potrait",
 "cat": "paintings",
