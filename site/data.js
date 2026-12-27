@@ -9,6 +9,15 @@ window.ARTWORKS = [
 "cert": "MS-2026-0641"
 },
 {
+"id": "a-mosaic-of-kaleidoscope-calm-serenity-in-stained-glass-sunlit-joy",
+"title": "A Mosaic of Kaleidoscope Calm: Serenity in Stained Glass & Sunlit Joy",
+"cat": "paintings",
+"date": "2026-12-23",
+"w": 1200,
+"h": 1200,
+"cert": "MS-2026-0642"
+},
+{
 "id": "family-potrait",
 "title": "Family Potrait",
 "cat": "paintings",
