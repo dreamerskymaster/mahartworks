@@ -1,5 +1,14 @@
 window.ARTWORKS = [
 {
+"id": "buddha-where-eternal-peace-blooms",
+"title": "Buddha: Where Eternal Peace Blooms \ud83c\udf38",
+"cat": "paintings",
+"date": "2026-12-28",
+"w": 962,
+"h": 1185,
+"cert": "MS-2026-0643"
+},
+{
 "id": "whispers-of-the-diya-sacred-glow-festive-radiance",
 "title": "Whispers of the Diya: Sacred Glow & Festive Radiance \u2728",
 "cat": "paintings",
