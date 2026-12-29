@@ -1,5 +1,14 @@
 window.ARTWORKS = [
 {
+"id": "sacred-harmony-the-divine-om-mandala",
+"title": "Sacred Harmony \u2013 the Divine Om Mandala",
+"cat": "mandalas",
+"date": "2026-12-29",
+"w": 1200,
+"h": 1190,
+"cert": "MS-2026-0644"
+},
+{
 "id": "whispers-of-the-diya-sacred-glow-festive-radiance",
 "title": "Whispers of the Diya: Sacred Glow & Festive Radiance \u2728",
 "cat": "paintings",
@@ -70,15 +79,6 @@ window.ARTWORKS = [
 "w": 1007,
 "h": 1200,
 "cert": "MS-2026-0633"
-},
-{
-"id": "sacred-harmony-the-divine-om-mandala",
-"title": "Sacred Harmony \u2013 the Divine Om Mandala",
-"cat": "mandalas",
-"date": "2026-11-17",
-"w": 1200,
-"h": 1158,
-"cert": "MS-2026-0632"
 },
 {
 "id": "hanuman-saibaba",
