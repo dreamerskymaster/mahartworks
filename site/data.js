@@ -3726,15 +3726,6 @@ window.ARTWORKS = [
 "cert": "MS-2021-0040"
 },
 {
-"id": "madhubani",
-"title": "Madhubani",
-"cat": "drawings",
-"date": "2021-09-06",
-"w": 1200,
-"h": 900,
-"cert": "MS-2021-0039"
-},
-{
 "id": "sad-broken-heart-doodle",
 "title": "Sad Broken Heart Doodle",
 "cat": "drawings",

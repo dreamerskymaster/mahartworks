@@ -1,6 +1,6 @@
 # Mahalakshmi Srikanth — Vanna Reverie
 
-> Mahalakshmi Srikanth is an artist in Mumbai, India. She makes paintings, drawings and sketches, mandalas, rangoli and kolam, and handmade crafts. This website is her portfolio of 584 artworks; artworks and commissions can be enquired about by email. Vanna Reverie ("Every Stroke Tells a Story") is the name she sells her art under.
+> Mahalakshmi Srikanth is an artist in Mumbai, India. She makes paintings, drawings and sketches, mandalas, rangoli and kolam, and handmade crafts. This website is her portfolio of 583 artworks; artworks and commissions can be enquired about by email. Vanna Reverie ("Every Stroke Tells a Story") is the name she sells her art under.
 
 - Website: https://vanna-reverie.pages.dev/
 - Based in: Mumbai, Maharashtra, India
@@ -13,7 +13,7 @@
 
 - [Paintings](https://vanna-reverie.pages.dev/paintings): 248 artworks. Paintings on canvas, glass and stone: Ganesha, Krishna and Radha, Indian folk art such as Madhubani and Warli, landscapes, sunsets and abstracts.
 - [Oil Paintings](https://vanna-reverie.pages.dev/oils): 2 artworks. Oil paintings on canvas: deities such as Panchamukhi Hanuman, Kathakali faces, running horses and landscapes.
-- [Drawings & Sketches](https://vanna-reverie.pages.dev/drawings): 153 artworks. Pencil sketches, line drawings, doodles and zentangle patterns in sketch pen and crayon, many from her sketchbook.
+- [Drawings & Sketches](https://vanna-reverie.pages.dev/drawings): 152 artworks. Pencil sketches, line drawings, doodles and zentangle patterns in sketch pen and crayon, many from her sketchbook.
 - [Mandalas](https://vanna-reverie.pages.dev/mandalas): 59 artworks. Hand-drawn mandalas: intricate circular patterns, in colour and in black and white.
 - [Rangoli & Kolam](https://vanna-reverie.pages.dev/rangoli): 119 artworks. Rangoli and kolam made for festivals and special days, such as Diwali, Onam, Pongal and Navratri. Rangoli is temporary floor art; similar designs can be made on request.
 - [Crafts](https://vanna-reverie.pages.dev/crafts): 3 artworks. Handmade crafts: mirror work, embroidery, painted plates, diya holders, door hangings and best-out-of-waste pieces.
@@ -304,7 +304,7 @@ From life’s many roles to discovering my artist’s soul, every canvas reflect
 - [Kathakali Framed Oil Painting](https://vanna-reverie.pages.dev/art/kathakali-face-framed): June 2025
 - [Panchamukhi Hanuman Framed Oil & Acrylic Painting](https://vanna-reverie.pages.dev/art/panchamukhi-hanuman-framed)
 
-### Drawings & Sketches (153)
+### Drawings & Sketches (152)
 
 - [Village Home Doorway Line Drawing](https://vanna-reverie.pages.dev/art/village-home-doorway-line-drawing): October 2026
 - [Peacock Zentangle Doodle](https://vanna-reverie.pages.dev/art/peacock-zentangle-doodle): October 2026
@@ -379,7 +379,6 @@ From life’s many roles to discovering my artist’s soul, every canvas reflect
 - [Cubist Faces Crayon Drawing](https://vanna-reverie.pages.dev/art/cubist-faces-crayon-drawing): September 2021
 - [Ganesha in Kalas](https://vanna-reverie.pages.dev/art/ganesha-in-kalas): September 2021
 - [Wedding Couple Under Mandap](https://vanna-reverie.pages.dev/art/wedding-couple-under-mandap): September 2021
-- [Madhubani](https://vanna-reverie.pages.dev/art/madhubani): September 2021
 - [Sad Broken Heart Doodle](https://vanna-reverie.pages.dev/art/sad-broken-heart-doodle): September 2021
 - [Ganesha Spiral Zentangle](https://vanna-reverie.pages.dev/art/ganesha-spiral-zentangle): September 2021
 - [Happy Onam Mahabali](https://vanna-reverie.pages.dev/art/happy-onam-mahabali): August 2021
