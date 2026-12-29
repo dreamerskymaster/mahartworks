@@ -4,9 +4,9 @@ window.ARTWORKS = [
 "title": "Sacred Harmony \u2013 the Divine Om Mandala",
 "cat": "mandalas",
 "date": "2026-12-29",
-"w": 1200,
-"h": 1190,
-"cert": "MS-2026-0644"
+"w": 927,
+"h": 912,
+"cert": "MS-2026-0645"
 },
 {
 "id": "whispers-of-the-diya-sacred-glow-festive-radiance",
