@@ -37,7 +37,7 @@ window.ARTWORKS = [
 },
 {
 "id": "whispers-of-golden-cascade-where-quiet-waters-meet-stillness-in-motion-peace",
-"title": "Whispers of Golden Cascade, Where Quiet Waters Meet Stillness in Motion, Peace",
+"title": "Stillness in Motion-whispers of Golden Seren",
 "cat": "paintings",
 "date": "2026-12-15",
 "w": 928,
