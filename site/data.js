@@ -9,6 +9,15 @@ window.ARTWORKS = [
 "cert": "MS-2026-0645"
 },
 {
+"id": "divine-embrace-celebration-of-colour-love-devotion-harmony-2",
+"title": "Divine Embrace-celebration of Colour,love, Devotion, Harmony",
+"cat": "paintings",
+"date": "2026-12-29",
+"w": 1074,
+"h": 1200,
+"cert": "MS-2026-0646"
+},
+{
 "id": "whispers-of-the-diya-sacred-glow-festive-radiance",
 "title": "Whispers of the Diya: Sacred Glow & Festive Radiance \u2728",
 "cat": "paintings",
@@ -37,7 +46,7 @@ window.ARTWORKS = [
 },
 {
 "id": "whispers-of-golden-cascade-where-quiet-waters-meet-stillness-in-motion-peace",
-"title": "Stillness in Motion-whispers of Golden Seren",
+"title": "Stillness in Motion-whispers of Golden Serenity",
 "cat": "paintings",
 "date": "2026-12-15",
 "w": 928,
